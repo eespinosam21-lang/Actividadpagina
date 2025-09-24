@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verificación Léxico - Moderno</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Verificación Léxico con Expresiones Regulares</h1>
+
+    <section class="input-group">
+      <label for="correo" class="label">Correo Institucional</label>
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="correo"
+          placeholder="usuario1@curnvirtual.edu.co o a.voto@curn.edu.co"
+          class="input"
+        />
+        <button class="btn" onclick="verificarCorreo()">Verificar</button>
+      </div>
+      <p id="resultCorreo" class="result"></p>
+    </section>
+
+    <section class="input-group">
+      <label for="hexadecimal" class="label">Número Hexadecimal</label>
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="hexadecimal"
+          placeholder="#FFF o #123ABC"
+          class="input"
+        />
+        <button class="btn" onclick="verificarHexadecimal()">Verificar</button>
+      </div>
+      <p id="resultHexadecimal" class="result"></p>
+    </section>
+
+    <section class="input-group">
+      <label for="decimal" class="label">Número Decimal (0,0 - 5,0)</label>
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="decimal"
+          placeholder="Ejemplo: 3,5"
+          class="input"
+        />
+        <button class="btn" onclick="verificarDecimal()">Verificar</button>
+      </div>
+      <p id="resultDecimal" class="result"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
